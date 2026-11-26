@@ -134,6 +134,8 @@ ________________________________________<br>
 
 •	Interface up messages after no shutdown on each link <br>
 
+<img width="958" height="504" alt="image" src="https://github.com/user-attachments/assets/1d63f72f-2feb-41df-b89a-9cd91db65078" />
+
 
 
 ________________________________________<br>
