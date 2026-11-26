@@ -1,5 +1,5 @@
 # Ex. No: 8   Packet Tracer: Connect a Router to a LAN
-# Date: ___________
+# Date: 26/11/2026
 ________________________________________<br>
 # Objective
 Configure and verify router LAN/WAN interfaces in Cisco Packet Tracer and test end-to-end connectivity.<br>
@@ -15,7 +15,10 @@ ________________________________________<br>
 •	Copper straight-through cables for LAN links; Serial DCE/DTE cable for WAN link <br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing R1—S1—PC1/PC2 and R2—S2—PC3/PC4, plus R1–R2 Serial link S0/0/0.)<br>
+
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/ef32ebf5-7cee-4b43-9694-b92f7a6bc5c0" />
+
+
 ________________________________________<br>
 Addressing Table (from activity)<br>
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -113,8 +116,26 @@ ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2 (after configuration)<br>
 •	show ip route on R1 and R2<br>
+
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/86f4c3f1-4ac1-4ecc-bc4e-3aa7f6ea4bc4" />
+
+
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/ee9239ca-9fed-44cf-9199-aa666355cbee" />
+
+
+
 •	Successful ping PC1 → PC4; R2 → PC2<br>
+
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/7f80166b-e40c-4f73-8b27-e6173acd95df" />
+
+
+<img width="956" height="505" alt="image" src="https://github.com/user-attachments/assets/3f4bc52a-3cc0-4a14-bca8-1ff2ab949202" />
+
+
 •	Interface up messages after no shutdown on each link <br>
+
+
+
 ________________________________________<br>
 # Result
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
